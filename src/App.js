@@ -5,7 +5,7 @@ import { MdDelete } from "react-icons/md";
 import './App.css';
 
 // Base URL for API calls. Change this for production.
-const API_BASE_URL = 'http://localhost:5000';
+const API_BASE_URL = 'https://amberflux-screen-back-1.onrender.com';
 
 function App() {
   // State management
